@@ -1,0 +1,43 @@
+# THE ABYSS IGNORE LIST
+# We hunt clean. We do not track trash.
+
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyc
+*.so
+*.o
+
+# Virtual environment
+
+ss_venv/
+venv/
+env/
+.env
+*.env
+
+# The Database
+db.sqlite3
+*.db
+
+# Static & Media Files
+/staticfiles/
+/static/
+/media/
+
+# IDE Configuration
+.vscode/
+.idea/
+*swp
+*.swo
+.DS_Store
+
+# Logs & temporary Files
+
+*.logs
+*.tmp
+*.pid
+
+
+
